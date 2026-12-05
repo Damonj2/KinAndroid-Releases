@@ -9,3 +9,4 @@ abcabd9ca977b684009ebb2d078b335c0cc2517fe32287139073127bb5a54ebf  Kin-v1.3-beta.
 d42c7af7434829a5f3c43f59af994fb92244607b3ac50224bdf13e5ba1ba996d  Kin-v1.3-beta.13-adblock-log-debug.apk
 e2bc2b07bb023633071cf868523b8e3cd19842d2535e800c09da8665c58d029d  Kin-v1.3-beta.14-dns-multi-upstream-debug.apk
 cf52148ee895793ab8db73adfcc2ebe456b4bc30b8e805192e90414cfe0f6e21  Kin-v1.4-beta.3-release.apk
+deffa9e03cee26b42f283794eb3e7976f6f37a986e93f0943704536a325eef92  Kin-v1.4-beta.4-release.apk

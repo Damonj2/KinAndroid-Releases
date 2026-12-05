@@ -1,18 +1,19 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "versionName": "1.4-beta.3",
-  "versionCode": 39,
-  "tag": "v1.4-beta.3",
-  "apkUrl": "https://github.com/Damonj2/KinAndroid-Releases/releases/download/v1.4-beta.3/Kin-v1.4-beta.3-release.apk",
-  "apkSha256": "cf52148ee895793ab8db73adfcc2ebe456b4bc30b8e805192e90414cfe0f6e21",
-  "apkSize": 128196440,
-  "releaseUrl": "https://github.com/Damonj2/KinAndroid-Releases/releases/tag/v1.4-beta.3",
-  "publishedAt": "2026-11-19T06:44:31Z",
+  "versionName": "1.4-beta.4",
+  "versionCode": 40,
+  "tag": "v1.4-beta.4",
+  "apkUrl": "https://github.com/Damonj2/KinAndroid-Releases/releases/download/v1.4-beta.4/Kin-v1.4-beta.4-release.apk",
+  "apkSha256": "deffa9e03cee26b42f283794eb3e7976f6f37a986e93f0943704536a325eef92",
+  "apkSize": 127997908,
+  "releaseUrl": "https://github.com/Damonj2/KinAndroid-Releases/releases/tag/v1.4-beta.4",
+  "publishedAt": "2026-12-05T08:18:16Z",
   "notes": [
-    "修复订阅双国旗：部分订阅节点名自带 🇭🇰 / 🇺🇸 等国旗 emoji，节点列表左侧又会按国家码自动渲染一面旗，导致同一节点出现两面旗。现在名称文本先剥离自带旗帜，左侧自动旗帜改从原始节点名推断（兼容存量 DB 中 country 为空的数据），每个节点只显示一面旗。",
-    "移除虚拟定位：彻底删除模拟位置模块及全部入口——工具页「虚拟位置」、设置页「位置权限」与「模拟位置应用」、导航路由、manifest 权限与前台服务、诊断字段、DataStore 键及相关测试。应用不再声明任何定位/模拟位置权限。",
-    "设置页诊断副标题同步去掉「定位」字样；诊断摘要不再包含 Virtual Location / Mock Location 字段。",
-    "验证：versionCode 39；单元测试 293 项 0 失败；release 签名证书与历史包完全一致（SHA-256 3d7be670…a55b8），可覆盖升级；APK 内无虚拟定位类与定位权限残留；OTA 资产下载后 sha256/size 与本地构建一致。"
+    "新增按需连接：设置→按需连接，连接指定 Wi-Fi 时自动暂停代理，离开后自动恢复（仅恢复由此功能暂停的连接，不替用户自动打开手动关闭的代理）。支持总开关、逐条规则启用/停用、增删，按 SSID 精确匹配。",
+    "权限说明：Android 8+ 读取 Wi-Fi 名称需精确定位权限，Android 10+ 后台读取还需「始终允许」。Kin 只在本地匹配规则，不上传、不记录位置；无权限时规则不触发。",
+    "Android 12+ 后台启动前台服务被拦截时，自动恢复会捕获异常并保留状态，待切回 App 前台时重试，不引发崩溃。",
+    "新启动图标：替换为绿色 K 标志（奶油白底），全 dpi + 自适应图标，图形位于安全区内不被裁切。",
+    "验证：versionCode 40；单元测试 304 项 0 失败；release 签名证书与历史包完全一致（SHA-256 3d7be670…a55b8），可覆盖升级；assembleRelease 构建成功。"
   ]
 }
