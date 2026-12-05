@@ -1,19 +1,16 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "versionName": "1.4-beta.4",
-  "versionCode": 40,
-  "tag": "v1.4-beta.4",
-  "apkUrl": "https://github.com/Damonj2/KinAndroid-Releases/releases/download/v1.4-beta.4/Kin-v1.4-beta.4-release.apk",
-  "apkSha256": "deffa9e03cee26b42f283794eb3e7976f6f37a986e93f0943704536a325eef92",
-  "apkSize": 127997908,
-  "releaseUrl": "https://github.com/Damonj2/KinAndroid-Releases/releases/tag/v1.4-beta.4",
-  "publishedAt": "2026-12-05T08:18:16Z",
+  "versionName": "1.4-beta.5",
+  "versionCode": 41,
+  "tag": "v1.4-beta.5",
+  "apkUrl": "https://github.com/Damonj2/KinAndroid-Releases/releases/download/v1.4-beta.5/Kin-v1.4-beta.5-release.apk",
+  "apkSha256": "68f7c3f221177b3cca706fc870ff5ff3e62e9aa8e00d8670fa4e494753eedd3c",
+  "apkSize": 128005233,
+  "releaseUrl": "https://github.com/Damonj2/KinAndroid-Releases/releases/tag/v1.4-beta.5",
+  "publishedAt": "2026-12-05T08:33:42Z",
   "notes": [
-    "新增按需连接：设置→按需连接，连接指定 Wi-Fi 时自动暂停代理，离开后自动恢复（仅恢复由此功能暂停的连接，不替用户自动打开手动关闭的代理）。支持总开关、逐条规则启用/停用、增删，按 SSID 精确匹配。",
-    "权限说明：Android 8+ 读取 Wi-Fi 名称需精确定位权限，Android 10+ 后台读取还需「始终允许」。Kin 只在本地匹配规则，不上传、不记录位置；无权限时规则不触发。",
-    "Android 12+ 后台启动前台服务被拦截时，自动恢复会捕获异常并保留状态，待切回 App 前台时重试，不引发崩溃。",
-    "新启动图标：替换为绿色 K 标志（奶油白底），全 dpi + 自适应图标，图形位于安全区内不被裁切。",
-    "验证：versionCode 40；单元测试 304 项 0 失败；release 签名证书与历史包完全一致（SHA-256 3d7be670…a55b8），可覆盖升级；assembleRelease 构建成功。"
+    "修复通知栏小图标：VPN 前台服务通知此前复用 ic_launcher_foreground（layer-list 彩色位图），Android 通知栏 small icon 只取 alpha 做单色剪影，导致渲染异常/显示旧图标。新增专用单色 K 剪影 ic_stat_kin（全 5 档 dpi），setSmallIcon 改用它，通知栏现在正确显示新 K 标志。",
+    "验证：versionCode 41；单元测试 304 项 0 失败；release 签名证书与历史包完全一致（SHA-256 3d7be670…a55b8），可覆盖升级；APK 资源表内已确认包含 ic_stat_kin。"
   ]
 }
